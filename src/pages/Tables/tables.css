@@ -1,0 +1,126 @@
+
+.page-container {
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.header-row h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+
+.btn-primary {
+  background: #0a66c2;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.btn-primary:hover {
+  background: #084c91;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  background: white;
+}
+
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.styled-table thead {
+  background: #0a66c2;
+  color: white;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.styled-table tbody tr:hover {
+  background: #f3f7ff;
+  transition: 0.2s;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.badge-green {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge-red {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.edit-link {
+  color: #0a66c2;
+  cursor: pointer;
+  text-decoration: none;
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.edit-link:hover {
+  text-decoration: underline;
+}
+
+.delete-link {
+  color: #b91c1c;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.delete-link:hover {
+  text-decoration: underline;
+}
+
+.empty-text {
+  margin-top: 10px;
+  padding: 15px;
+  text-align: center;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  color: #555;
+}
+
+@media (max-width: 600px) {
+  .header-row h2 {
+    font-size: 18px;
+  }
+  .btn-primary {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}

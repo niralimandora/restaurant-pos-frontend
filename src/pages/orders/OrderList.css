@@ -1,0 +1,133 @@
+.order-list-container {
+  padding: 24px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.order-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.order-list-header h2 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.add-order-btn {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.add-order-btn:hover {
+  background-color: #0b5ed7;
+}
+
+.order-table-container {
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.order-table th {
+  padding: 16px;
+  border-bottom: 1px solid #e9ecef;
+  color: #6c757d;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.order-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e9ecef;
+  color: #333;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.order-table tr:last-child td {
+  border-bottom: none;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: white;
+}
+
+.status-paid {
+  background-color: #198754; 
+}
+
+.status-preparing {
+  background-color: #0dcaf0; 
+  color: black;
+}
+.status-preparing {
+  background-color: #0d6efd; 
+  color: white;
+}
+
+.status-served {
+  background-color: #ffc107; 
+  color: black;
+}
+
+.status-pending {
+  background-color: #ffc107; 
+  color: black;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 16px;
+  margin-right: 8px;
+  transition: opacity 0.2s;
+}
+
+.action-btn:hover {
+  opacity: 0.7;
+}
+
+.btn-edit {
+  color: #0d6efd;
+}
+
+.btn-delete {
+  color: #dc3545;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 40px;
+  color: #6c757d;
+}
